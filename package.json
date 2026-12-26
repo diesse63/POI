@@ -1,0 +1,12 @@
+{
+  "name": "poi-map-pro",
+  "private": true,
+  "version": "0.0.0",
+  "description": "POI Map Pro (PWA) - local dev server",
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "start": "node scripts/dev.js",
+    "test": "node --experimental-vm-modules tests/test-transitous.mjs"
+  },
+  "license": "MIT"
+}

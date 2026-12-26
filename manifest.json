@@ -1,0 +1,26 @@
+{
+  "name": "POI Map Pro",
+  "short_name": "POI Map",
+  "id": "poi-manager-app",
+  "description": "Gestione avanzata dei punti di interesse e itinerari di viaggio.",
+  "start_url": "index.html",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#F2F2F7",
+  "theme_color": "#1a73e8",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "POI-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "POI-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
