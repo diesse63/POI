@@ -1,0 +1,36 @@
+# Configurazioni private
+/config.php
+/db_config.php
+.env
+.env.*
+!.env.example
+*.local
+*.local.*
+*.pem
+*.key
+*.p12
+*.pfx
+.htpasswd
+**/.htpasswd
+/private/*
+!/private/.htaccess
+# Dati e backup; il solo schema vuoto è incluso
+*.sql
+!/db.sql
+*.sqlite
+*.sqlite3
+*.db
+*.bak
+*.backup
+*.zip
+*.tar
+*.gz
+*.log
+/uploads/
+/backups/
+/data/
+/node_modules/
+/.claude/
+/.vscode/
+.DS_Store
+Thumbs.db
